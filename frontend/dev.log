@@ -1,0 +1,20 @@
+
+> frontend@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.4.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.219.102:3000
+
+ ✓ Starting...
+ ✓ Ready in 1182ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.5s (569 modules)
+ GET / 200 in 2620ms
+ ✓ Compiled /favicon.ico in 58ms (341 modules)
+ GET /favicon.ico 200 in 115ms
+ ✓ Compiled in 191ms (551 modules)
+ GET / 200 in 118ms
+ ✓ Compiled /favicon.ico in 57ms (341 modules)
+ GET /favicon.ico 200 in 115ms
+[?25h
